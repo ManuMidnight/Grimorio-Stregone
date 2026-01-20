@@ -1,0 +1,24 @@
+{
+  "name": "Grimorio Stregone",
+  "short_name": "Grimorio",
+  "description": "Wiki degli incantesimi per Stregone",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#2b1d0e",
+  "theme_color": "#2b1d0e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi6dkmgm7_P-n-p0G6rJjEqI4i3HXPO-vf8btoPgr2RErDIGRv",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi6dkmgm7_P-n-p0G6rJjEqI4i3HXPO-vf8btoPgr2RErDIGRv",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
